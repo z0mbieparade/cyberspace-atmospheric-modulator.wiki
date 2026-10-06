@@ -4,7 +4,10 @@ Right-click a username, or press and hold it on a touch screen, for a menu of wh
 
 | Item | What it does |
 |---|---|
-| **Color** | Opens that name's [nick colors](Nick-Colors#one-name) dialog: color, icons, style. Shown while nick colors is on |
+| **Color** | Opens that name's [nick colors](Nick-Colors#one-name) dialog: color, icons, style. Shown while nick colors is on, unless only chooms are colored |
+| **Add Color** | With [only chooms colored](Nick-Colors#chooms), adds them to your chooms, so their names get colored |
+| **Edit Color** | With only chooms colored, for a choom: the same dialog as **Color** |
+| **Remove Color** | With only chooms colored, for a choom: takes them off your chooms. Their custom color stays saved for if you add them again |
 | **Notes** | Opens that name's [notes](Nick-Notes). Shown while nick notes is on |
 | **Poke** | Sends the same nudge as the **[P] Poke** button on their profile |
 | **Profile** | Goes to their profile |

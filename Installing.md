@@ -2,7 +2,7 @@
 
 Install the script from its GitHub file. Grease/Tampermonkey then keeps it up to date.
 
-1. Install Greasemonkey or Tampermonkey browser extension. Other userscript extensions may work but aren't tested.
+1. Install Greasemonkey or Tampermonkey browser extension. Other userscript extensions may work but aren't tested. In MonkeyScript, everything but [Image Undither](Image-Undither#when-it-doesnt-work) works.
 2. Open [cyberspace-atmospheric-modulator.user.js](https://raw.githubusercontent.com/z0mbieparade/cyberspace-atmospheric-modulator/refs/heads/main/cyberspace-atmospheric-modulator.user.js) and choose **Install**.
 3. Reload Cyberspace.
 
@@ -13,7 +13,7 @@ Grease/Tampermonkey asks once for each site the script connects to. Allow both.
 | Site | Used for |
 |---|---|
 | `raw.githubusercontent.com` | Checking for updates, and loading [site-wide nick styles](Nick-Colors#site-wide-overrides) |
-| `api.cyberspace.online` | [Poke](User-Menu), and sending [Report Issue](Backup-and-Troubleshooting#report-issue) and Request Override as C-Mail |
+| `api.cyberspace.online` | [Poke](User-Menu), sending [Report Issue](Backup-and-Troubleshooting#report-issue) and Request Override as C-Mail, and finding your own name when you turn on [Only color my chooms](Nick-Colors#chooms) |
 
 The API calls use the login session the site already has. The script never saves, logs or sends that session anywhere but `api.cyberspace.online`, and only calls the API when you choose something that needs it.
 

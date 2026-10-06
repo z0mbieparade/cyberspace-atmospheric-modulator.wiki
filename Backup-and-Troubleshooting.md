@@ -6,10 +6,10 @@ The last section of **Settings > AtmoMod** covers the whole script. The Grease/T
 
 | Control | What it does |
 |---|---|
-| Save Settings File, Copy to Clipboard | Exports every setting: the feature switches, nick colors' settings, per-name styles, and notes |
+| Save Settings File, Copy to Clipboard | Exports every setting: the feature switches, nick colors' settings, per-name styles, chooms, and notes |
 | Load Settings File, Paste from Clipboard | Imports an export from this script. **Warning:** it replaces the settings it holds |
 
-Per-name styles come back limited to colors, fonts, spacing, decoration and icons, whoever made the file: a shared file is a way to get script onto the page, so an import cannot tell yours from anyone's. Anything else typed under Additional CSS is left out, and the import says how many styles it left out.
+Per-name styles come back limited to color, background color, font, letter spacing, text decoration, inversion and icons, whoever made the file. Icons keep up to 50 characters, other values up to 200, and no CSS value may hold `url()`, `image-set()`, `expression()`, `javascript:`, `\`, `;`, `{`, `}`, `<`, `>`, a line break or another control character. The reason: a shared file is a way to get script onto the page, so an import cannot tell yours from anyone's. Anything else typed under Additional CSS is left out, and the import says how many styles it left out.
 
 Debug mode is not exported. A file from the separate Nick Colors userscript goes through **Import from Nick Colors** instead ([Installing](Installing#moving-from-nick-colors)).
 

@@ -4,6 +4,8 @@ Keep personal notes on a user so you can remember who they are. Only you see the
 
 Choose **Notes** in a name's [user menu](User-Menu), write, and choose **Save**. Saving an empty note removes it. The dialog's **[SETTINGS]** button goes to [Settings](Settings), where nick notes is switched on and off.
 
+The **Chooms** section in [Settings](Settings#chooms) shows every note beside its name. Click a note, or the pencil after it, to open the same Notes dialog, or **add note** on a user without one; the trash button deletes a note after asking, and cannot be undone.
+
 ## Where notes come from
 
 Notes have their own storage. Any found in nick colors' storage move over automatically, and replace that user's note here. That covers:
