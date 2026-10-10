@@ -15,7 +15,11 @@ The API calls use the login session for your account. The script never saves, lo
 
 ## Updates
 
-When a newer version is published, a banner at the top of the page will let you know along with a line telling you what the update added/fixed/changed. If you dismissed it and want to see it, you can check  the **Changelog** section at the bottom of **Settings > AtmoMod**.
+When a newer version is published, a banner at the top of the page will let you know along with a line telling you what the update added/fixed/changed. 
+
+![Update Banner](assets/update-banner.png)
+
+If you dismissed it and want to see it, you can check  the **CHANGELOG** section at the bottom of **Settings > AtmoMod**.
 
 ![CHANGELOG](assets/changelog.png "CHANGELOG")
 
