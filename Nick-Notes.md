@@ -1,19 +1,14 @@
 # Nick Notes
 
-Keep personal notes on a user so you can remember who they are. Only you see them, when you hover the name or focus it with the keyboard; Escape hides them.
+Keep personal notes on a user so you can remember who they are. Only you see them. I added this because I've got a terrible memory and have a hard time keeping track of users until I've know them for a while.
 
-Choose **Notes** in a name's [user menu](User-Menu), write, and choose **Save**. Saving an empty note removes it. The dialog's **[SETTINGS]** button goes to [Settings](Settings), where nick notes is switched on and off.
+![Nick Notes setting](assets/settings-nick-notes.png) 
+To add a new user note, right click their nickname and choose "Notes"
 
-The **Chooms** section in [Settings](Settings#chooms) shows every note beside its name. Click a note, or the pencil after it, to open the same Notes dialog, or **add note** on a user without one; the trash button deletes a note after asking, and cannot be undone.
+![Nick Notes Dialog](assets/nick-notes-dialog.png)
 
-## Where notes come from
+Enter a note and click **\[ SAVE \]** . Now on hover over their nick you'll see that note:
 
-Notes have their own storage. Any found in nick colors' storage move over automatically, and replace that user's note here. That covers:
+![Nick Notes on hover](assets/nick-notes-hover.png)
 
-- notes saved before nick notes was its own feature,
-- notes brought in with **Import from Nick Colors** ([Installing](Installing#moving-from-nick-colors)),
-- notes in a settings file saved by an older version.
-
-## Privacy
-
-The [debug log and Report Issue](Backup-and-Troubleshooting) count your notes but never include them. A whole-script settings file does include them, so you can restore them.
+Next: [World Clock](World-Clock)

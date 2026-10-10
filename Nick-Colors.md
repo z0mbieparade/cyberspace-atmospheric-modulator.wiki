@@ -38,7 +38,7 @@ Now it's time customize, maybe you decide you don't want any hue, saturation, or
 
 ![Monochrome Mode Off](assets/nick-colors-monochrome-mode-off.png)
 
-That's what this toggle is for, it means all the nick colors will be exactly the same color. You can still vary them in other ways such as bold, italic, small-caps, icons.
+That's what this toggle is for, it means all the nick colors will be exactly the same color. You can still vary them in other ways such as bold, italic, small-caps, icons. It starts on your site theme's text color, unless you already picked one.
 
 ![Monochrome Mode On](assets/nick-colors-monochrome-mode-on.png)
 
@@ -59,7 +59,7 @@ Or maybe you HATE the background color, in that case you can toggle it off:
 Style variations are also hashed, so if you enable any they'll show the same on every other user's browser that's also got them turned on. What they look like off, just plain text nicknames:
 ![Contrast: Auto-Inversion OFF](assets/nick-colors-style-variation-off.png)
 
-Enabling most of them you get some fun italics, font-weights, small-caps, and icons. This allows users that don't want colors on their theme to add something to make nicknames easier to tell apart visually. Or even just more variation in addition to colors.
+Enabling most of them you get some fun italics, font-weights, small-caps, and icons. This allows users that don't want colors on their theme to add something to make nicknames easier to tell apart visually. Or even just more variation in addition to colors. A name in a cIRC /me line always stays italic, like the rest of the line.
 ![Contrast: Auto-Inversion OFF](assets/nick-colors-style-variation-on.png)
 
 ### Moving from Nick Colors
