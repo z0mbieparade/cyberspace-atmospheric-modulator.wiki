@@ -1,16 +1,9 @@
-# Image Undither
 
-Hover a dithered image, focus it, or press and hold it on a touch screen, and the original shows in its place. It shows at the dithered image's size, cropped the same way, so the page does not move.
-
-A GIF in chat works the same way on hover or press and hold, but not on focus: the site draws it on a canvas, which cannot take keyboard focus.
-
-Switch it off, or change how long a touch must hold, in [Settings](Settings): **Show original image on hover**, and **Press-and-hold time on touch screens**.
-
-## How it works
+# Undither Functionality
 
 Cyberspace dithers every image in the browser, with a WebGL Bayer shader in the theme's colors. The `<img>` only ever gets the rendered `blob:` PNG; the original's address never reaches the page.
 
-The script hooks the site's dither pipeline, `drawImage` → `texImage2D` → `toBlob` → `URL.createObjectURL`, to learn which original produced each `blob:`. It swaps the original in while the image is hovered, focused or held.
+The script hooks the site's dither pipeline, `drawImage` > `texImage2D` > `toBlob` > `URL.createObjectURL`, to learn which original produced each `blob:`. It swaps the original in while the image is hovered, focused or held.
 
 GIFs in chat take another road: the site fetches each through `/api/gif-proxy`, decodes the frames itself, and dithers them onto a `<canvas>` frame by frame. The script notes each GIF's original and size as it is fetched, and follows the frames to the canvas they end up on. Hovering that canvas lays the original GIF over it.
 

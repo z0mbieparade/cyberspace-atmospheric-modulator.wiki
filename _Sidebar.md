@@ -2,13 +2,15 @@
 
 **Using it**
 - [Installing](Installing)
-- [Image Undither](Image-Undither)
-- [User Menu](User-Menu)
+- [Settings](Settings)
+- [Image Undither](Undither-Images.md)
 - [Nick Colors](Nick-Colors)
 - [Nick Notes](Nick-Notes)
-- [Settings](Settings)
+- [World Clock](World-Clock)
+- [User Menu](User-Menu)
 - [Backup and Troubleshooting](Backup-and-Troubleshooting)
 
 **Under the hood**
+- [Undither Functionality](Undither-Functionality.md)
 - [Color Logic](Color-Logic)
 - [Development](Development)
