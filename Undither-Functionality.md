@@ -42,3 +42,5 @@ document.addEventListener('atmo:stats', e => console.log(JSON.parse(e.detail)), 
 Nothing printed means the hooks never ran. Every `pipelineStats` count at 0, with dithered images on the page, means they run apart from the page.
 
 Paste those lines into a [Report Issue](Backup-and-Troubleshooting#report-issue).
+
+Next: [Color Logic](Color-Logic)

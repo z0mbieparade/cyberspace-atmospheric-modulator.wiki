@@ -3,7 +3,7 @@
 **Using it**
 - [Installing](Installing)
 - [Settings](Settings)
-- [Image Undither](Undither-Images.md)
+- [Image Undither](Undither-Images)
 - [Nick Colors](Nick-Colors)
 - [Nick Notes](Nick-Notes)
 - [World Clock](World-Clock)

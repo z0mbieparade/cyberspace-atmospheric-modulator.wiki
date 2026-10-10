@@ -21,4 +21,4 @@ Uses the cyberspace API to poke that user. Rate limited to once an hour.
 ### Profile
 View that user's profile. 
 
-Next: [Backup and Troubleshooting](Backup and Troubleshooting)
+Next: [Backup and Troubleshooting](Backup-and-Troubleshooting)

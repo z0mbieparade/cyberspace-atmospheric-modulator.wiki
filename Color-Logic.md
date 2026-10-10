@@ -1,6 +1,6 @@
 # Color Logic
 
-How nick colors picks each name's color: theme detection, color generation, range mapping, and WCAG-compliant contrast-based inversion.
+How nick colors picks each name's color: theme detection, color generation, range mapping, and WCAG-compliant contrast-based inversion. (This gets pretty dense, FYI, if you are interested in color math.)
 
 ## Table of Contents
 
@@ -411,3 +411,5 @@ expect(styles.backgroundColor).toBeUndefined()
 | `satSpread` | 15 | ± percentage from theme saturation |
 | `useSiteThemeLit` | false | Match lightness to site theme |
 | `litSpread` | 10 | ± percentage from theme lightness |
+
+Next: [Development](Development)
