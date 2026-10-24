@@ -14,6 +14,18 @@ If you choose to leave `Follow site theme` off you can select a preset to start 
 
 The nick color examples under the preset buttons stay at the top while you scroll the settings below them, so you can see what each change does.
 
+### Whose nicks get colored
+
+At the top of the Nick Colors section, pick whose names get their own color. Everyone else keeps the site's default colors.
+
+![Nick Colors whose nick](assets/nick-colors-whose-nick.png) 
+
+| Choice | Colors |
+|---|---|
+| ★★ Best chooms | Chooms with 2 stars |
+| Every ★ choom | Every choom with at least one star |
+| Everyone (default) | Every name |
+
 ### Preset Examples
 
 ![Full Spectrum Preset](assets/nick-colors-dark-full-spectrum.png)
@@ -74,12 +86,12 @@ Allows you to reset just the color settings back to the preset, without touching
 
 Some users have a style everyone sees by default. These come from [`overrides.json`](https://raw.githubusercontent.com/z0mbieparade/cyberspace-atmospheric-modulator/refs/heads/main/overrides.json) in the repo. Your own custom styles can override it. 
 
-If you too would like a custom nickname override color (e.g. by default you show as italic yellow but you'd really rather be pink and bold) you can send your style via cMail on Cyberspace and get an override entry. 
+If you too would like a custom nickname override color (e.g. by default you show as italic yellow but you'd really rather be pink and bold) you can send your style via C-Mail on Cyberspace and get an override entry. 
 
 1. Right click on your nickname and adjust your personal color and styles to your heart's content.
-2. scroll down to the bottom of that dialog and click "Request Override." This will send me (z0ylent) a style via cMail so it can be added to overrides.
+2. scroll down to the bottom of that dialog and click "Request Override." This will send me (z0ylent) a style via C-Mail so it can be added to overrides.
 
 ![Nick Color Overrides](assets/nick-color-override.png)
 
 
-Next: [Nick Notes](Nick-Notes)
+Next: [Nick Effects](Nick-Effects)

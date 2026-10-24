@@ -14,4 +14,4 @@ Scroll down on the **AtmoMod** tab to the World Clock section. You can enable/di
 
 ![The World Clock settings: switches for 24-hour time and UTC offsets, a button for each city with NYC, London and Sydney filled, then Your cities listing Denver (America/Denver) with a trash button, and the Name, Time zone and Add fields](assets/world-clock-settings.png)
 
-Next: [User Menu](User-Menu)
+Next: [Emoji Picker](Emoji-Picker)

@@ -12,6 +12,18 @@ Mobile:
 
 What the tab looks like (May have additional settings):
 
-![The AtmoMod tab, last in the row of settings tabs: the warning to report problems to @z0ylent, then the Atmospheric Modulator Settings section with its switches for undithering images, nick colors and nick notes](assets/settings-main.png)
+![The Atmospheric Modulator Settings section, with its switches for undithering images, nick colors, nick effects, nick notes, the world clock and the emoji picker](assets/settings-main.png)
+
+## Chooms
+
+The **Chooms** section lists everyone you have starred, colored or written a note about. It shows while Nick Colors, Nick Effects or Nick Notes is on. 
+
+![The Chooms settings section](assets/chooms.png)
+
+Each row has:
+
+- **Two star buttons**, one star for friends, two stars for your best choomies.
+- **Nickname** Right-click or long-press it for their user menu which allows you to make edits like you would anywhere else you see their nickname on the site.
+- **Their note**, while Nick Notes is on, with buttons to edit or delete it.
 
 Next: [Undither Images](Undither-Images)

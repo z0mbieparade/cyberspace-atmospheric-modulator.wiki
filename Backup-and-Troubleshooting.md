@@ -21,7 +21,7 @@ Exports all of your settings, the debug log, the browser version, etc for easy u
 ### Copy Debug Log
 Same as above, but to clipboard instead of file.
 ### Report Issue
-Send an issue report to z0ylent on cyberspace via cMail. Includes your debug log.
+Send an issue report to z0ylent on cyberspace via C-Mail. Includes your debug log.
 
 ## Reset
 
